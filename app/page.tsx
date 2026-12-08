@@ -8,7 +8,7 @@ type SectionProps={id:string,number?:string,title:string,eyebrow?:string,childre
 function Section({id,number,title,eyebrow,children}:SectionProps){return <motion.section id={id} className="section-card scroll-mt-28" initial={{opacity:0,y:22}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.12}} transition={{duration:.5}}><div className="section-head">{number&&<span className="section-number">{number}</span>}<div>{eyebrow&&<div className="eyebrow">{eyebrow}</div>}<h2>{title}</h2></div></div>{children}</motion.section>}
 function ToothMark(){return <div className="tooth-mark" aria-hidden="true">🦷<span>⌕</span></div>}
 export default function Home(){
- const [dark,setDark]=useState(false),[menu,setMenu]=useState(false),[demo,setDemo]=useState(false),[active,setActive]=useState(1),[done,setDone]=useState<number[]>([]),[feedback,setFeedback]=useState('');
+ const [dark,setDark]=useState(false),[menu,setMenu]=useState(false),[demo,setDemo]=useState(false),[active,setActive]=useState(1),[done,setDone]=useState<number[]>([]),[feedback,setFeedback]=useState(''),[selectedAnswer,setSelectedAnswer]=useState<number|null>(null);
  const nav=[['Beranda','home'],['Materi','materi'],['Aktivitas','aktivitas'],['Evaluasi','evaluasi'],['Tentang Media','tentang']];
  const jump=(id:string)=>{document.getElementById(id)?.scrollIntoView({behavior:'smooth'});setMenu(false)};
  const activeParagraph=paragraphs[active];
