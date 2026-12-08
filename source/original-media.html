@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Misi Detektif Gigi – Ide Pokok dan Ide Pendukung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e6f6fb;--dot:#bfe5f1;--card:#fffdf6;--tx:#1d2b45;--mut:#4f6480;--pk:#ffc6dd;--pkd:#b0124f;--gr:#b6efc6;--grd:#16692f;--yl:#ffe58f;--yld:#6b4e00;--bd:#9fd3e4;--ac:#1f78c8;--h1:#1b5e9e;--h2:#1c7f9e;--sh:#8bc4d8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c27;--dot:#183041;--card:#1a2d3b;--tx:#eaf4fb;--mut:#a9bfd0;--pk:#8a3358;--pkd:#ffc2dc;--gr:#1f6b3c;--grd:#c4f5d3;--yl:#5e4c10;--yld:#ffe9a6;--bd:#2e4b60;--ac:#7cc0ff;--h1:#17426e;--h2:#145a70;--sh:#0a131b}}
+:root[data-theme="dark"]{--bg:#0f1c27;--dot:#183041;--card:#1a2d3b;--tx:#eaf4fb;--mut:#a9bfd0;--pk:#8a3358;--pkd:#ffc2dc;--gr:#1f6b3c;--grd:#c4f5d3;--yl:#5e4c10;--yld:#ffe9a6;--bd:#2e4b60;--ac:#7cc0ff;--h1:#17426e;--h2:#145a70;--sh:#0a131b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(var(--dot) 2.5px,transparent 3px);background-size:26px 26px;color:var(--tx);font-family:"Nunito","Trebuchet MS",Arial,sans-serif;font-size:18px;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:12px 14px 28px}
+h1,h2,.pill,.box b,button.go,.tabs button,.tag{font-family:"Fredoka","Nunito","Trebuchet MS",Arial,sans-serif}
+
+/* header */
+header{position:relative;overflow:hidden;text-align:center;color:#fff;background:linear-gradient(135deg,var(--h1),var(--h2));border-radius:0 0 36px 36px;padding:22px 16px 40px;margin:0 -14px 22px;box-shadow:0 6px 0 var(--sh)}
+header .bub{position:absolute;border-radius:50%;background:rgba(255,255,255,.16);animation:fl 7s ease-in-out infinite}
+header .b1{width:70px;height:70px;left:6%;top:14%}
+header .b2{width:38px;height:38px;right:10%;top:20%;animation-delay:-2s}
+header .b3{width:52px;height:52px;right:22%;bottom:12%;animation-delay:-4s}
+header .b4{width:26px;height:26px;left:20%;bottom:16%;animation-delay:-1s}
+@keyframes fl{50%{transform:translateY(-12px)}}
+header svg{position:relative;width:118px;height:auto;filter:drop-shadow(0 5px 0 rgba(0,0,0,.18));animation:wob 2.4s ease-in-out 1}
+@keyframes wob{20%{transform:rotate(-7deg)}50%{transform:rotate(6deg)}80%{transform:rotate(-3deg)}}
+h1{position:relative;font-size:clamp(30px,8vw,42px);line-height:1.1;margin:8px 0 6px;font-weight:700;text-shadow:0 3px 0 rgba(0,0,0,.22)}
+.sub{position:relative;font-size:16px;opacity:.95}
+section .sub{color:var(--mut);opacity:1;font-size:17px}
+.stamp{position:relative;display:inline-block;margin-top:12px;border:3px dashed #ffe58f;color:#ffe58f;border-radius:12px;padding:2px 14px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:15px;transform:rotate(-3deg)}
+
+/* section = kartu berkas */
+section{position:relative;background:var(--card);border:3px solid var(--bd);border-radius:24px;padding:26px 18px 18px;margin:30px 0;box-shadow:0 6px 0 var(--sh)}
+section::before{content:"";position:absolute;top:-13px;left:50%;width:90px;height:24px;margin-left:-45px;background:var(--yl);opacity:.9;border-radius:4px;transform:rotate(-2deg)}
+h2{display:flex;align-items:center;gap:10px;font-size:24px;line-height:1.2;margin:0 0 12px;font-weight:600}
+h2 .n{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--ac);color:#fff;font-size:20px;box-shadow:0 3px 0 rgba(0,0,0,.2)}
+section:nth-of-type(2n) h2 .n{background:var(--pkd);color:#fff}
+section:nth-of-type(3n) h2 .n{background:var(--grd);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2 .n{color:#12202b}}
+p{margin:8px 0}
+
+.pill{display:inline-block;border-radius:999px;padding:2px 12px;font-weight:600;font-size:16px;margin-bottom:6px}
+.pk{background:var(--pk);color:var(--pkd)}
+.gr{background:var(--gr);color:var(--grd)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+.box{border-radius:18px;padding:12px 14px;border:3px dashed}
+.box.pk{border-color:var(--pkd);background:var(--pk);color:var(--tx)}
+.box.gr{border-color:var(--grd);background:var(--gr);color:var(--tx)}
+.box .pill{background:var(--card)}
+.box.pk .pill{color:var(--pkd)}.box.gr .pill{color:var(--grd)}
+.box b{display:block;font-size:22px;font-weight:600}
+
+/* gigi ide mini */
+.mini{display:flex;align-items:center;gap:14px;margin:14px 0 4px;padding:10px 12px;border-radius:18px;background:var(--bg)}
+.mini svg{flex:none;width:96px;height:auto}
+.mini div{font-size:17px}
+.mini .pill{margin:2px 0}
+
+.sent{position:relative;display:block;width:100%;text-align:left;font:inherit;color:var(--tx);background:var(--card);border:3px solid var(--bd);border-radius:16px;padding:10px 12px 10px 16px;margin:10px 0;cursor:pointer;box-shadow:0 4px 0 var(--bd);transition:transform .12s,box-shadow .12s}
+.sent:hover{border-color:var(--ac)}
+.sent:active{transform:translateY(3px);box-shadow:0 1px 0 var(--bd)}
+.sent:focus-visible,button:focus-visible{outline:4px solid var(--ac);outline-offset:3px}
+.sent.pk{background:var(--pk);border-color:var(--pkd);box-shadow:0 4px 0 var(--pkd);animation:pop .45s}
+.sent.gr{background:var(--gr);border-color:var(--grd);box-shadow:0 4px 0 var(--grd)}
+.sent.no{animation:sh .3s}
+.sent .tag{display:block;margin-bottom:2px;font-weight:600;font-size:15px}
+.sent.pk .tag{color:var(--pkd)}.sent.gr .tag{color:var(--grd)}
+@keyframes sh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@keyframes pop{40%{transform:scale(1.04)}}
+
+button.go{font-weight:600;font-size:18px;background:var(--ac);color:#fff;border:0;border-radius:14px;padding:9px 18px;cursor:pointer;margin-top:8px;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+button.go:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.go,:root:not([data-theme="light"]) .tabs button.on{color:#0f1c27}}
+.fb{min-height:28px;font-weight:800;margin-top:8px}
+.fb:not(:empty){background:var(--bg);border-radius:14px;padding:8px 12px}
+.ingat{background:var(--yl);color:var(--tx);border-radius:18px;padding:12px 16px;border:3px dashed var(--yld)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.tabs button{font-weight:600;font-size:17px;border:3px solid var(--bd);background:var(--card);color:var(--tx);border-radius:999px;padding:4px 16px;cursor:pointer}
+.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+
+.step{display:flex;gap:12px;align-items:flex-start;margin:10px 0;padding:8px 10px;background:var(--bg);border-radius:16px}
+.step span{flex:none;background:var(--ac);color:#fff;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:600;box-shadow:0 3px 0 rgba(0,0,0,.2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .step span,:root:not([data-theme="light"]) h2 .n{color:#0f1c27}}
+
+/* tiket keluar */
+.tiket{position:relative;border:3px dashed var(--pkd);border-radius:16px;background:var(--bg);padding:6px 16px 10px;margin-top:8px}
+.tiket::before,.tiket::after{content:"";position:absolute;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:var(--card);border:3px solid var(--pkd)}
+.tiket::before{left:-14px;clip-path:inset(0 0 0 50%)}
+.tiket::after{right:-14px;clip-path:inset(0 50% 0 0)}
+
+/* pesan penutup */
+.pesan{text-align:center;background:var(--yl);border-color:var(--yld)}
+.pesan p{font-family:"Fredoka",sans-serif;font-size:21px;font-weight:500}
+.sikat{height:18px;margin:6px auto 0;max-width:260px;border-radius:999px;background:repeating-linear-gradient(90deg,#fff 0 12px,#7cc0ff 12px 24px);border:3px solid var(--yld)}
+
+.para{background:var(--bg);border:3px solid var(--bd);border-radius:18px;padding:12px 14px;margin:10px 0 14px;line-height:1.9}
+.para .lbl{display:block;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:16px;color:var(--mut);margin-bottom:2px}
+.para sup{font-weight:800;font-size:12px;color:var(--mut)}
+.para .s{border-radius:8px;padding:1px 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.para .s.pk{background:var(--pk);color:var(--tx)}
+.para .s.gr{background:var(--gr);color:var(--tx)}
+/* konfeti */
+.cf{position:fixed;width:10px;height:10px;border-radius:3px;pointer-events:none;z-index:99;animation:cf .9s ease-out forwards}
+@keyframes cf{to{transform:translate(var(--dx),var(--dy)) rotate(420deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<i class="bub b1"></i><i class="bub b2"></i><i class="bub b3"></i><i class="bub b4"></i>
+<svg viewBox="0 0 130 124" aria-hidden="true">
+<path d="M30 34C30 16 50 14 62 22C74 14 94 16 94 34C94 50 88 56 86 76C84 100 80 112 74 112C68 112 68 92 62 92C56 92 56 112 50 112C44 112 40 100 38 76C36 56 30 50 30 34Z" fill="#fff" stroke="#1d3b63" stroke-width="4" stroke-linejoin="round"/>
+<path d="M33 26C36 6 88 6 91 26Z" fill="#7a4b2a" stroke="#1d3b63" stroke-width="3" stroke-linejoin="round"/>
+<rect x="26" y="24" width="72" height="8" rx="4" fill="#9a6338" stroke="#1d3b63" stroke-width="3"/>
+<circle cx="52" cy="46" r="4.5" fill="#1d3b63"/><circle cx="72" cy="46" r="4.5" fill="#1d3b63"/>
+<circle cx="44" cy="56" r="5" fill="#ffb3d1"/><circle cx="80" cy="56" r="5" fill="#ffb3d1"/>
+<path d="M53 58Q62 67 71 58" fill="none" stroke="#1d3b63" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="102" cy="78" r="15" fill="rgba(255,255,255,.45)" stroke="#ffb300" stroke-width="5"/>
+<path d="M112 89L124 104" stroke="#ffb300" stroke-width="7" stroke-linecap="round"/>
+</svg>
+<h1>Misi Detektif Gigi</h1>
+<div class="sub">Ayo temukan ide pokok dan ide pendukung!<br>Bahasa Indonesia Kelas III · Bab 1 “Teman Baik Amel”</div>
+<div class="stamp">🔎 KASUS GIGI SEHAT</div>
+</header>
+
+<section>
+<h2><span class="n">1</span>Apa itu teks eksposisi?</h2>
+<p>Teks eksposisi adalah teks yang menjelaskan suatu hal atau informasi agar pembaca tahu dan mengerti. Teks tentang gigi ini menjelaskan cara menjaga kesehatan gigi. 🪥</p>
+</section>
+
+<section>
+<h2><span class="n">2</span>Kenalan dengan Gigi Ide</h2>
+<div class="two">
+<div class="box pk"><span class="pill pk">🌸 Merah muda</span><b>Ide Pokok</b>Gagasan utama dalam paragraf. Hal yang paling penting dan dijelaskan oleh kalimat lain.</div>
+<div class="box gr"><span class="pill gr">🌿 Hijau</span><b>Ide Pendukung</b>Kalimat yang menjelaskan dan memperkuat ide pokok.</div>
+</div>
+<div class="mini">
+<svg viewBox="0 0 110 112" aria-hidden="true">
+<path d="M12 42C12 12 42 6 55 22C68 6 98 12 98 42C98 60 88 64 55 64C22 64 12 60 12 42Z" fill="#ffc6dd" stroke="#b0124f" stroke-width="4" stroke-linejoin="round"/>
+<path d="M26 60L50 60L46 98C44 108 30 108 28 98Z" fill="#b6efc6" stroke="#16692f" stroke-width="4" stroke-linejoin="round"/>
+<path d="M60 60L84 60L82 98C80 108 66 108 64 98Z" fill="#b6efc6" stroke="#16692f" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="42" cy="38" r="3.5" fill="#1d3b63"/><circle cx="68" cy="38" r="3.5" fill="#1d3b63"/>
+<path d="M45 48Q55 56 65 48" fill="none" stroke="#1d3b63" stroke-width="3" stroke-linecap="round"/>
+</svg>
+<div><b>Gigi Ide Mini</b><br><span class="pill pk">Mahkota</span> tempat ide pokok<br><span class="pill gr">Akar</span> tempat ide pendukung</div>
+</div>
+<p class="ingat">💡 <b>Ingat Ya!</b> Ide pokok bisa berada di <b>awal</b> atau di <b>akhir</b> paragraf.</p>
+</section>
+
+<section>
+<h2><span class="n">3</span>Contoh dari Pak/Bu Guru</h2>
+<p class="sub">Baca paragraf ini, lalu tekan tombol untuk melihat jawabannya.</p>
+<div id="demo"></div>
+<button class="go" id="demoBtn" type="button">🔎 Tunjukkan jawabannya</button>
+<div class="fb" id="demoFb"></div>
+</section>
+
+<section>
+<h2><span class="n">4</span>Angkat Kartu Detektif!</h2>
+<p class="sub">Pilih kalimat yang menurutmu <b>ide pokok</b> dengan menekannya. Lalu baca alasannya.</p>
+<div class="tabs" id="tabs"></div>
+<div id="quiz"></div>
+<div class="fb" id="quizFb"></div>
+</section>
+
+<section>
+<h2><span class="n">5</span>Langkah Misi Berpasangan</h2>
+<div class="step"><span>1</span><div>Buka amplop. Pembaca membacakan empat kartu kalimat.</div></div>
+<div class="step"><span>2</span><div>Diskusi: kalimat mana yang paling utama dan dijelaskan kalimat lain?</div></div>
+<div class="step"><span>3</span><div>Tempel kartu ide pokok di mahkota, tiga kartu lain di akar Gigi Ide Mini.</div></div>
+<div class="step"><span>4</span><div>Lapor: “Ide pokok paragraf kami adalah … Kami memilih kalimat itu karena … Ide pendukungnya adalah …”</div></div>
+<div class="step"><span>5</span><div>Tanggapi teman: “Aku setuju karena …” atau “Aku ingin menambahkan …”</div></div>
+</section>
+
+<section>
+<h2><span class="n">6</span>Tiket Keluar 🎟️</h2>
+<p class="sub">Kerjakan sendiri di kertasmu.</p>
+<div class="tiket">
+<p><i>Makan makanan manis terlalu sering dapat merusak gigi. Gula pada permen dan cokelat diubah kuman di mulut menjadi asam. Asam itu membuat gigi menjadi berlubang. Karena itu, kita perlu mengurangi makanan manis dan berkumur setelah makan.</i></p>
+<p>1. Tulis ide pokok paragraf di atas. Mengapa kamu memilih kalimat itu?<br>2. Tulis dua ide pendukung paragraf di atas.</p>
+</div>
+</section>
+
+<section class="pesan">
+<h2 style="justify-content:center">🪥 Pesan Detektif Gigi</h2>
+<p>Gosok gigi dua kali sehari: pagi hari dan sebelum tidur. Gigi sehat, senyum hebat! 😁</p>
+<div class="sikat"></div>
+</section>
+</main>
+
+<script>
+var P=[
+{n:"Paragraf 1",ans:0,why:"Kalimat (1) paling utama. Kalimat (2), (3), dan (4) menjelaskan mengapa gigi penting.",s:["Menjaga kesehatan gigi sangat penting bagi anak-anak.","Gigi membantu kita mengunyah makanan dengan baik.","Gigi juga membuat kita dapat berbicara dengan jelas.","Selain itu, gigi yang sehat membuat senyum kita tampak indah."]},
+{n:"Paragraf 2",ans:3,why:"Ide pokok ada di akhir paragraf. Kalimat (1), (2), dan (3) menjelaskan cara menggosok gigi.",s:["Kita menggosok gigi pada pagi hari dan malam hari sebelum tidur.","Gerakan menggosok dilakukan dengan lembut ke semua sisi gigi.","Menggosok gigi dengan benar membuat napas menjadi segar.","Jadi, cara merawat gigi yang paling mudah adalah menggosok gigi dua kali sehari."]},
+{n:"Paragraf 3",ans:2,o:[2,0,3,1],why:"Kalimat tentang makanan memengaruhi kesehatan gigi paling utama. Kalimat lain menjelaskannya.",s:["Sayur dan buah membuat tubuh kita sehat, termasuk gigi.","Setelah makan, kita dianjurkan minum air putih.","Makanan yang kita pilih memengaruhi kesehatan gigi.","Mengonsumsi permen, cokelat, dan minuman manis terlalu sering dapat meningkatkan risiko gigi berlubang."]},
+{n:"Paragraf 4",ans:1,o:[1,0,2,3],why:"Memeriksakan gigi ke dokter gigi adalah gagasan utama. Tiga kalimat lain menjelaskan manfaatnya.",s:["Dokter gigi dapat menemukan gigi berlubang sejak awal.","Kita perlu memeriksakan gigi ke dokter gigi secara berkala.","Dokter gigi dapat membersihkan karang gigi yang sulit dibersihkan sendiri.","Dokter gigi juga dapat memberi saran cara menggosok gigi yang benar."]}
+];
+function mk(p){
+ return p.s.map(function(t,i){
+  var b=document.createElement("button");b.className="sent";b.type="button";b.textContent=t;b.dataset.i=i;return b});
+}
+function mark(btns,ans,pr){
+ if(pr)[].forEach.call(pr.querySelectorAll(".s"),function(s){s.classList.add(+s.dataset.i===ans?"pk":"gr")});
+ btns.forEach(function(b,i){
+  var pok=i===ans;
+  b.className="sent "+(pok?"pk":"gr");
+  var tg=document.createElement("span");tg.className="tag";tg.textContent=pok?"🌸 IDE POKOK":"🌿 IDE PENDUKUNG";
+  b.insertBefore(tg,b.firstChild);
+ });
+}
+function para(p){
+ var d=document.createElement("div"),l=document.createElement("span");
+ d.className="para";l.className="lbl";l.textContent="📖 "+p.n;d.appendChild(l);
+ (p.o||p.s.map(function(_,i){return i})).forEach(function(i,n){
+  var u=document.createElement("sup"),s=document.createElement("span");
+  u.textContent="("+(n+1)+") ";s.className="s";s.dataset.i=i;s.textContent=p.s[i]+" ";
+  d.appendChild(u);d.appendChild(s);
+ });
+ return d;
+}
+function pop(el){
+ try{
+  if(window.matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  var r=el.getBoundingClientRect(),cs=["#f06fa5","#3fbf6a","#ffc83d","#4aa3f0","#ff8a5c"];
+  for(var i=0;i<20;i++){
+   var s=document.createElement("span"),a=Math.random()*6.28,d=60+Math.random()*90;
+   s.className="cf";s.style.left=(r.left+r.width/2)+"px";s.style.top=(r.top+r.height/2)+"px";
+   s.style.background=cs[i%5];s.style.setProperty("--dx",Math.cos(a)*d+"px");s.style.setProperty("--dy",Math.sin(a)*d+30+"px");
+   document.body.appendChild(s);
+   setTimeout(function(x){x.remove()},950,s);
+  }
+ }catch(e){}
+}
+// demo
+(function(){
+ var d=document.getElementById("demo"),p=P[0],bt=mk(p);
+ var pr=para(p);d.appendChild(pr);
+ bt.forEach(function(b){d.appendChild(b)});
+ document.getElementById("demoBtn").onclick=function(){
+  if(d.querySelector(".tag"))return;
+  mark(bt,p.ans,pr);pop(bt[p.ans]);
+  document.getElementById("demoFb").textContent=p.why;
+ };
+})();
+// kuis
+var done={};
+function tabs(k){
+ var t=document.getElementById("tabs").children;
+ for(var j=0;j<t.length;j++){
+  t[j].className=j===k-1?"on":"";
+  t[j].textContent=P[j+1].n+(done[j+1]?" ✅":"");
+ }
+}
+function show(k){
+ var q=document.getElementById("quiz"),fb=document.getElementById("quizFb");
+ q.innerHTML="";fb.textContent="";
+ var p=P[k],bt=mk(p);
+ var pr=para(p);q.appendChild(pr);
+ bt.forEach(function(b,i){
+  q.appendChild(b);
+  b.onclick=function(){
+   if(q.querySelector(".tag"))return;
+   if(i===p.ans){mark(bt,p.ans,pr);pop(bt[p.ans]);fb.textContent="🎉 Hebat, kamu detektif yang jeli! "+p.why;done[k]=1;tabs(k)}
+   else{b.classList.remove("no");void b.offsetWidth;b.classList.add("no");fb.textContent="Hmm, kalimat ini menjelaskan kalimat lain. Coba cari yang paling utama! 🔎"}
+  };
+ });
+ tabs(k);
+}
+(function(){
+ var t=document.getElementById("tabs");
+ P.forEach(function(p,k){
+  if(k===0)return;
+  var b=document.createElement("button");b.type="button";b.textContent=p.n;
+  b.onclick=function(){show(k)};
+  t.appendChild(b);
+ });
+ show(1);
+})();
+</script>
+</body>
+</html>
